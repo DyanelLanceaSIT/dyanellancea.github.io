@@ -1,0 +1,204 @@
+---
+title: "FYP Project"
+---
+
+## Flood Monitoring Drone System (FMDS)
+
+{{< video https://www.youtube.com/watch?v=m8Vxb_OpQuY >}}
+
+
+
+![SIT Logo](images/SITLogo.png){width="150px" style="float: right; margin: 0 0 20px 20px;"}
+
+### Introduction
+
+The **Flood Monitoring Drone System (FMDS)** is a Major Project developed during my time at **Temasek Polytechnic**. It combines autonomous drone technology with IoT sensors and AI-powered image analysis to provide early flood detection and monitoring capabilities for Singapore's flood-prone areas.
+
+<div class="highlight-box">
+
+### About
+
+Floods are becoming increasingly common in Singapore, often causing damage to both the environment and property. To address this issue, we have designed a smart drone capable of navigating inaccessible areas while equipped with sensors to collect real-time environmental data.
+
+</div>
+
+### Key Features
+
+The FMDS system provides comprehensive flood monitoring through three main capabilities:
+
+#### 🌡️ Temperature Monitoring
+- Real-time temperature data collection
+- Continuous environmental monitoring
+- Integration with weather data sources
+
+#### 💦 Humidity Tracking
+- Environmental humidity measurements
+- Real-time data streaming
+- Historical data analysis
+
+#### 🖼️ Aerial Imaging
+- Visual aerial data capture and analysis
+- AI-powered flood detection
+- Automated image processing
+
+### Technology Outline
+
+Our architecture stack is built on the **TIG framework** (Telegraf, InfluxDB, and Grafana). The ESP32 (server) and Raspberry Pi (client) are connected to the same access point (AP) for seamless data communication.
+
+#### System Architecture
+
+The system consists of:
+
+- **ESP32**: Acts as the server, collecting sensor data
+- **Raspberry Pi 4**: Client device that processes and transmits data
+- **DJI Tello Drone**: Autonomous drone for aerial imaging
+- **DHT22 Sensor**: Environmental data collection (temperature and humidity)
+- **TIG Stack**: Data pipeline and visualization
+  - **Telegraf**: Data collection agent
+  - **InfluxDB**: Time-series database
+  - **Grafana**: Visualization and monitoring dashboard
+
+### 🔄 Image Analysis Workflow
+
+The system follows a sophisticated workflow for flood detection:
+
+#### 1. Image Capture
+Drone captures images and transmits to Raspberry Pi as Base64-encoded strings, ensuring efficient data transfer over the network.
+
+#### 2. Data Packaging
+Raspberry Pi packages images into JSON payloads, structuring the data for AI processing and including metadata such as timestamp and location.
+
+#### 3. AI Analysis
+Google Vertex AI processes images to identify flood signs including:
+- High water levels
+- Blocked drains
+- Overflow areas
+- Potential flood risks
+
+#### 4. Data Storage
+Analysis results and images are sent to InfluxDB for storage and monitoring, enabling historical analysis and trend identification.
+
+### System Architecture Diagram
+
+![System Architecture Diagram](images/Sys-arch-diag.png){width="100%" style="display: block; margin: 20px auto; border-radius: 10px;"}
+
+### 📊 Dashboard & Alerts
+
+Grafana is integrated with an alerting system, allowing real-time notifications to be sent to a Telegram channel whenever potential overflow or flood risks are detected. The dashboard also includes visualisations of the environmental data (temperature, and humidity) which are retrieved from OpenWeatherMap to complement on-site drone observations.
+
+#### Dashboard Features:
+- Real-time environmental data visualization
+- Historical trend analysis
+- Automated alert system via Telegram
+- Integration with OpenWeatherMap API
+- Flood risk assessment indicators
+
+### Dashboard Screenshot
+
+![Dashboard Screenshot](images/Dashboard.png){width="100%" style="display: block; margin: 20px auto; border-radius: 10px;"}
+
+### Prototype and Housing
+
+The physical prototype was designed using **TinkerCad** and then 3D printed using the school's facilities. The housing was designed to:
+
+- Protect sensitive electronic components
+- Allow for proper ventilation and cooling
+- Provide secure mounting for sensors
+- Enable easy access for maintenance
+
+#### Prototype Images
+
+![Prototype Image 1](images/prototype-1.JPG){width="100%" style="display: block; margin: 20px auto; border-radius: 10px;"}
+
+![Prototype Image 2](images/prototype-2.png){width="100%" style="display: block; margin: 20px auto; border-radius: 10px;"}
+
+### Components Used
+
+#### 🔧 Hardware
+
+| Component | Purpose |
+|-----------|---------|
+| **DJI Tello Drone** | Aerial imaging and navigation |
+| **ESP32** | Server for sensor data collection |
+| **Raspberry Pi 4** | Client device for data processing and transmission |
+| **DHT22 Sensor** | Temperature and humidity monitoring |
+
+#### 💻 Software
+
+| Technology | Purpose |
+|------------|---------|
+| **InfluxDB** | Time-series database for data storage |
+| **Grafana** | Visualization and monitoring dashboard |
+| **Telegraf** | Data collection and processing agent |
+| **Google Vertex AI** | AI-powered image analysis for flood detection |
+| **Telegram Bot API** | Alert notification system |
+
+### Technical Implementation Details
+
+#### Data Flow Architecture
+
+1. **Sensor Data Collection**: DHT22 sensor collects temperature and humidity data, transmitted via ESP32
+2. **Drone Imaging**: DJI Tello captures aerial images and sends to Raspberry Pi
+3. **Data Processing**: Raspberry Pi packages and processes all data
+4. **AI Analysis**: Images are sent to Google Vertex AI for flood detection
+5. **Data Storage**: All data (sensor readings, images, AI analysis) stored in InfluxDB
+6. **Visualization**: Grafana displays real-time and historical data
+7. **Alerting**: Automated alerts sent to Telegram when flood risks detected
+
+#### Network Configuration
+
+- ESP32 and Raspberry Pi connected to the same Access Point (AP)
+- Seamless data communication over local network
+- Secure data transmission protocols
+- Real-time data streaming capabilities
+
+### Project Impact
+
+This project addresses a critical need in Singapore:
+
+- **Early Warning System**: Provides early detection of potential flood conditions
+- **Accessibility**: Drones can access areas that are difficult for humans to monitor
+- **Real-time Monitoring**: Continuous data collection and analysis
+- **Automated Alerts**: Immediate notifications when risks are detected
+- **Data-Driven Decisions**: Historical data enables better flood management strategies
+
+### Challenges and Solutions
+
+#### Challenge 1: Drone Communication
+- **Problem**: Ensuring reliable communication between drone and ground station
+- **Solution**: Implemented robust error handling and retry mechanisms for data transmission
+
+#### Challenge 2: Image Processing
+- **Problem**: Processing large image files efficiently
+- **Solution**: Used Base64 encoding and optimized JSON payloads for efficient transmission
+
+#### Challenge 3: Real-time Data Streaming
+- **Problem**: Maintaining real-time data flow from multiple sources
+- **Solution**: Implemented TIG stack for efficient data pipeline management
+
+#### Challenge 4: AI Integration
+- **Problem**: Integrating Google Vertex AI for image analysis
+- **Solution**: Developed API integration with proper error handling and fallback mechanisms
+
+### Results and Outcomes
+
+The project successfully achieved:
+
+- ✅ Autonomous drone navigation and data collection
+- ✅ Real-time environmental monitoring (temperature and humidity)
+- ✅ AI-powered flood detection from aerial images
+- ✅ Automated alert system via Telegram
+- ✅ Comprehensive dashboard for data visualization
+- ✅ Integration of multiple technologies (IoT, AI, Cloud services)
+- ✅ Functional prototype with 3D-printed housing
+
+
+### Project Links
+
+- **Video Demo**: [YouTube Video](https://www.youtube.com/watch?v=m8Vxb_OpQuY)
+- **GitHub Documentation**: https://github.com/damiafuentes/DJITelloPy
+
+
+---
+
+> This project represents a significant achievement in applying IoT, AI, and drone technology to address real-world environmental challenges in Singapore.

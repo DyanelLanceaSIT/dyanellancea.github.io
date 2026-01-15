@@ -3,12 +3,20 @@ project:
   output-dir: docs
 
 website:
-  title: "temp_website"
+  title: "My Portfolio Website"
+  favicon: images/favicon.png
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: fyp-project.qmd
+        text: FYP Project
+      - href: data-visualization.qmd
+        text: Data Visualization
+      - href: fear-street.qmd
+        text: Fear Street
+      - href: reflection.qmd
+        text: Reflection on GenAI
 
 format:
   html:
@@ -17,6 +25,12 @@ format:
       - brand
     css: styles.css
     toc: true
-
-
+    toc-depth: 3
+    toc-location: left
+    code-fold: show
+    code-tools: true
+    embed-resources: true
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
 

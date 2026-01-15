@@ -1,0 +1,50 @@
+---
+title: "Reflection on the use of GenAI"
+---
+
+## Reflection on the Use of Generative AI
+
+### Introduction
+This page documents my experience using **Generative AI (GenAI) tools** to help complete this website development assessment. I'll share my honest thoughts, experiences, and insights about leveraging AI assistance in academic work.
+
+### The GenAI Tool I Used
+
+#### Tool Selection: **Claude**
+I chose to use **Claude** through the Cursor IDE platform for several reasons:
+
+1. **Code-Specific Capabilities**: Claude excels at understanding and generating code across multiple languages.
+2. **Context Awareness**: The tool maintains excellent context of the entire project.
+3. **Quarto/Markdown Support**: Strong understanding of Quarto, Markdown, and web development.
+
+### How GenAI Helped Me Complete This Assessment
+
+#### 1. Website Structure and Configuration
+**Challenge**: Setting up the Quarto website structure with proper YAML configuration.
+
+**AI Assistance**:
+* Generated the `_quarto.yml` file with all necessary configurations.
+* Explained the purpose of each YAML setting.
+
+> **Example**: The AI helped me understand how to structure the navbar, configure themes, and set up the output directory correctly.
+
+#### 2. CSS Styling Development
+**Challenge**: Creating comprehensive CSS styling that meets the "rich external styling" requirement.
+
+**AI Assistance**:
+* Generated a complete `styles.css` file with modern styling.
+* Suggested using CSS gradients and responsive media queries.
+
+### Beneficial vs. Challenging Aspects
+
+| Feature | Benefit | Challenge |
+| :--- | :--- | :--- |
+| **Efficiency** | Reduced time on repetitive tasks | Risk of over-reliance |
+| **Learning** | Provided context and reasoning | Generic/templated output |
+| **Errors** | Caught syntax errors early | Debugging AI-generated errors can be complex |
+
+### Key Takeaways
+1. **GenAI is a powerful learning tool** when used thoughtfully and critically.
+2. **Understanding is more important than speed** — always review and comprehend AI suggestions.
+3. **Personalization matters** — customize AI output to reflect genuine experiences.
+
+> "Technology is a useful servant but a dangerous master." — *Christian Lous Lange*

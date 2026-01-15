@@ -1,11 +1,74 @@
 ---
-title: "temp_website"
+title: "Home"
 ---
 
-This is a Quarto website.
+## Welcome
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Hello! I'm **Dyanel Lancea E. Balandra**, and this is my portfolio website for my Data Engineering & Visualisation module!
 
-```{r}
-1 + 1
+<div class="highlight-box">
+
+### About Me
+
+![Personal Photo](images/personalphoto.jpg){width="300px" style="float: right; margin: 0 0 20px 20px; border-radius: 10px;"}
+
+I am an undergraduate Applied Computing (Fintech) student from the Singapore Institute of Technology , with a Diploma in Computer Engineering from Temasek Polytechnic. During my free time, I love to teach new technologies to younger students as a Freelance STEM Trainer in Zenitant, as well as creating fun projects! Check them out below!
+
+</div>
+
+
+### Featured Projects
+
+Explore my work through the different sections of this website:
+
+1. **[FYP Project](fyp-project.qmd)** - My Final Year Project
+2. **[Data Visualization](data-visualization.qmd)** - Data visualization work
+3. **[Fear Street](fear-street.qmd)** - Movie review and analysis
+4. **[Reflection on GenAI](reflection.qmd)** - Thoughts on using Generative AI
+
+### Education
+
+![SIT Logo](images/SITLogo.png){width="200px" style="display: block; margin: 20px auto;"}
+
+I'm currently studying at **Singapore Institute of Technology (SIT)**, where I'm developing my skills in Data Science, Web Systems, and Web3 technology My academic journey has provided me with a strong foundation in both theoretical knowledge and practical application.
+
+### Skills & Technologies
+
+I work with various technologies and tools to bring my projects to life:
+
+- **Programming Languages**: JavaScript, Python, and more
+- **Web Development**: React, HTML, CSS, modern frameworks
+- **Game Development**: Various game engines and tools
+- **Data Analysis**: Data visualization and analytics tools
+
+### Get in Touch
+
+Feel free to explore my projects and reach out if you'd like to connect:
+
+```{=html}
+<a href="https://dyanel-lancea.vercel.app/" target="_blank" class="btn btn-primary btn-lg" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px;">
+  <i class="bi bi-globe"></i>
+  Portfolio Website
+</a>
+
+<a href="mailto:dyanellancea@gmail.com" class="btn btn-danger btn-lg" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px;">
+  <i class="bi bi-envelope-fill"></i>
+  Email
+</a>
+
+<a href="https://github.com/DyanelLancea" target="_blank" class="btn btn-dark btn-lg" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px;">
+  <i class="bi bi-github"></i>
+  GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/dyanel-lancea-balandra/" target="_blank" class="btn btn-primary btn-lg" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; background-color: #0077b5; border-color: #0077b5;">
+  <i class="bi bi-linkedin"></i>
+  LinkedIn
+</a>
+
+</div>
 ```
+
+---
+
+> "The only way to do great work is to love what you do." - Steve Jobs
